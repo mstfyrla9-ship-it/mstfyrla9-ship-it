@@ -8,10 +8,14 @@
 
 ### 📡 Official Telegram Channels
 
-[![SourceForging on Telegram](https://img.shields.io/badge/Telegram-SourceForging-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SourceForging)
-[![Telegram Channel](https://img.shields.io/badge/Telegram-Channel-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kkekekei2225)
+<a href="https://t.me/SourceForging">
+  <img src="assets/telegram-sourceforging.svg" alt="SourceForging on Telegram" height="60"/>
+</a>
+<a href="https://t.me/kkekekei2225">
+  <img src="assets/telegram-channel.svg" alt="Telegram Channel" height="60"/>
+</a>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/mstfyrla9-ship-it">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mstfyrla9-ship-it&show_icons=true&theme=tokyonight&hide_border=true&title_color=229ED9&icon_color=229ED9&count_private=true" alt="GitHub Stats"/>
